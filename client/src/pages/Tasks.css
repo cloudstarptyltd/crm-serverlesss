@@ -1,0 +1,24 @@
+.tasks-page {
+  max-width: 1400px;
+}
+
+.tasks-list {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.data-table tbody tr.completed {
+  opacity: 0.6;
+}
+
+.data-table tbody tr.completed td:nth-child(2) {
+  text-decoration: line-through;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "crm-serverless",
+  "version": "1.0.0",
+  "description": "Serverless CRM application with React and AWS Lambda",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../client && npm install",
+    "dev:backend": "cd backend && npm start",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "deploy:backend": "cd backend && npm run deploy"
+  },
+  "keywords": [
+    "crm",
+    "serverless",
+    "react",
+    "aws-lambda"
+  ],
+  "author": "",
+  "license": "MIT"
+}
